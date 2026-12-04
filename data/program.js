@@ -1,8 +1,8 @@
 // ============ PROGRAMME ============
-// Push / Pull en 2 versions (23/11) : Push A → Pull A → Push B → Pull B, 3 séances par semaine.
+// Push / Pull en 2 versions, adapté à L'Orange Bleue de Vinon (4/12) : Push A → Pull A → Push B → Pull B, 3 séances/semaine.
 const PROGRAM = [
   {
-    id:'A', name:'Push A', subtitle:'Couché · épaules · dips · presse', accent:'#C23B3B', when:'Push',
+    id:'A', name:'Push A', subtitle:'Couché · incliné machine · pec fly · presse', accent:'#C23B3B', when:'Push',
     exercises: [
       {id:'a1',restTime:180,name:'Développé couché barre',format:'Top set 4-6 + 3×6-8 · RIR 1-2',sets:4,topSet:true,rankKey:'bench',
         info:{
@@ -41,21 +41,22 @@ const PROGRAM = [
         ],
         interet:'Même rôle que le développé incliné haltères (**le haut des pectoraux**), mais **guidé** : tu peux pousser fort sans gérer l\'équilibre. Parfait quand la salle est pleine ou en fin de séance pecs.'
       }},
-    {id:'x-dips-assistes',restTime:120,name:'Dips assistés',reps:'8-12',format:'3×8-12 · RIR 1-2',sets:3,
+    {id:'x-pecfly',restTime:75,name:'Pec fly',reps:'12-15',format:'3×12-15 · RIR 0-1',sets:3,
       info:{
-        gif:'gifs/dips-assistes-machine.webp',
-        muscles:{ main:['Pectoraux (bas)', 'Triceps'], secondary:['Deltoïdes antérieurs'] },
+        gif:'gifs/pec-fly-machine.webp',
+        muscles:{ main:['Pectoraux'], secondary:['Deltoïdes antérieurs'] },
         execution:[
-          'Choisis l\'assistance : **plus le poids est lourd, plus la machine t\'aide**.',
-          'Genoux sur le coussin, mains sur les poignées, **buste légèrement penché en avant**.',
-          'Descends **jusqu\'à ce que les coudes forment environ 90°**.',
-          'Remonte en poussant, **sans verrouiller les coudes** en haut.',
+          'Règle le siège : **poignées à hauteur de poitrine**. Dos plaqué au dossier, tête dans l\'axe.',
+          '**Coudes légèrement fléchis et fixes** pendant tout le mouvement.',
+          'Rapproche les poignées devant toi **en arc de cercle** en soufflant, sans qu\'elles se touchent. **Serre les pecs 1 à 2 s**.',
+          '**Reviens lentement** jusqu\'à sentir l\'étirement, sans reposer la charge entre les répétitions.',
         ],
         erreurs:[
-          '**Descendre trop bas** : ça tire sur l\'avant des épaules.',
-          '**Hausser les épaules** vers les oreilles.',
+          '**Avancer le buste** ou pousser avec les pieds.',
+          '**Prendre de l\'élan**.',
+          '**Ouvrir trop loin** en arrière : arrête-toi quand tu sens l\'étirement.',
         ],
-        interet:'La version accessible des dips : tu progresses en **retirant de l\'assistance** au fil des semaines, jusqu\'aux dips au poids du corps.'
+        interet:'Isole les pectoraux sans gérer l\'équilibre, avec une **tension constante**. Bon en finition ou quand les bancs sont pris. **Ne remplace pas un développé** pour la force, mais complète bien.'
       }},
       {id:'a5',restTime:60,name:'Élévations latérales',format:'5×12-15 · dernière à fond',sets:5,
         info:{
@@ -127,59 +128,60 @@ const PROGRAM = [
     ]
   },
   {
-    id:'B', name:'Pull A', subtitle:'Hammer · tractions · rowing · leg curl', accent:'#2D7DD2', when:'Pull',
+    id:'B', name:'Pull A', subtitle:'Tirage large · neutre · rowing poulie · leg curl', accent:'#2D7DD2', when:'Pull',
     exercises: [
-    {id:'x-tirage-machine',topSet:true,restTime:150,name:'Tirage vertical Hammer',reps:'6-10',format:'Top set 6-8 + 3×8-10 · RIR 1-2',sets:4,
-      info:{
-        gif:'gifs/tirage-vertical-machine.webp',
-        muscles:{ main:['Grand dorsal'], secondary:['Biceps', 'Grand rond', 'Rhomboïdes'] },
-        execution:[
-          'Règle le siège : **cuisses bien calées** sous les boudins, bras tendus pour attraper les poignées.',
-          'Poitrine haute, **épaules basses** avant de tirer.',
-          'Tire les poignées **vers le haut de la poitrine en amenant les coudes vers les hanches**. Serre le dos 1 seconde.',
-          '**Remonte lentement** jusqu\'aux bras tendus, en gardant les épaules basses.',
-        ],
-        erreurs:[
-          '**Tirer avec les bras** au lieu des coudes : pense « coudes dans les poches ».',
-          '**Se pencher en arrière** pour s\'aider avec le poids du corps.',
-          '**Lâcher la remontée** : la phase lente travaille autant que la montée.',
-        ],
-        interet:'Remplace le tirage à la poulie quand elle est prise. Les deux bras travaillent **chacun de leur côté** : le plus faible ne peut pas tricher.'
-      }},
-    {id:'x-tractions-ass',restTime:120,name:'Tractions assistées',reps:'6-10',format:'4×6-10 · RIR 1-2',sets:4,
-      info:{
-        gif:'gifs/tractions-assistees.webp',
-        muscles:{ main:['Grand dorsal'], secondary:['Biceps', 'Milieu du dos'] },
-        execution:[
-          '**Règle l\'assistance** (le contrepoids qui t\'aide) et monte à genoux ou debout sur la plateforme.',
-          'Prise pronation un peu plus large que les épaules, **départ bras tendus**.',
-          'Tire en pensant **« coudes vers le bas »** jusqu\'à ce que **le menton passe la barre**. Souffle en montant.',
-          '**Tiens 1-2 s en haut**, puis **redescends lentement** jusqu\'aux bras complètement tendus.',
-          'Note l\'assistance en kg dans la case « charge » : **plus elle baisse, plus tu progresses**.',
-        ],
-        erreurs:[
-          'Tirer **avec les bras** plutôt qu\'avec le dos.',
-          'Faire des **demi-répétitions** : bras tendus en bas, menton au-dessus de la barre en haut.',
-          'Garder la même assistance des semaines : **baisse-la** dès que tu fais toutes tes répétitions.',
-        ],
-        interet:'**Le mouvement exact de la traction**, avec juste ce qu\'il faut d\'aide. En baissant l\'assistance de séance en séance, c\'est le chemin le plus direct vers **tes 3 tractions strictes**.'
-      }},
-    {id:'x-row-machine',restTime:120,name:'Rowing assis machine',reps:'8-12',format:'3×8-12 · RIR 1-2',sets:3,
-      info:{
-        gif:'gifs/rowing-assis-machine.webp',
-        muscles:{ main:['Milieu du dos (rhomboïdes, trapèzes)', 'Grand dorsal'], secondary:['Biceps', 'Deltoïdes postérieurs'] },
-        execution:[
-          'Règle le siège : **poignées à hauteur du bas de la poitrine**, poitrine contre le coussin.',
-          'Bras tendus, **épaules basses**.',
-          'Tire en amenant **les coudes vers l\'arrière**, près du corps. **Serre les omoplates** 1 seconde.',
-          '**Reviens lentement** jusqu\'aux bras tendus.',
-        ],
-        erreurs:[
-          '**Décoller la poitrine** du coussin pour tirer plus lourd.',
-          '**Tirer avec les bras** : pense coudes, pas mains.',
-        ],
-        interet:'Poitrine calée : **zéro stress sur le bas du dos**. Parfait remplaçant des rowings libres quand le dos est fatigué.'
-      }},
+      {id:'a4',topSet:true,restTime:150,name:'Tirage vertical large',format:'Top set 6-8 + 3×8-10 · RIR 1-2',sets:4,
+        info:{
+          gif:'gifs/tirage-vertical-large.webp',
+          muscles:{ main:['Grand dorsal'], secondary:['Biceps', 'Milieu du dos', 'Grand rond'] },
+          execution:[
+            '**Cuisses bien calées** sous les boudins, pieds à plat, abdos serrés.',
+            '**Prise pronation large**, un peu plus large que les épaules, sans exagérer.',
+            '**Abaisse d\'abord les épaules** et les omoplates, puis tire la barre **vers le haut de la poitrine** en bombant légèrement le torse.',
+            'Coudes tirés **vers le bas et un peu vers l\'arrière**, buste presque immobile (un léger recul est OK).',
+            '**Remonte lentement**, sans laisser la barre tirer les épaules vers les oreilles.',
+          ],
+          erreurs:[
+            '**Se balancer en arrière** pour tirer plus lourd.',
+            'Descendre la barre loin sous le menton ou derrière la nuque.',
+            'Tirer avec les bras : pense **« coudes vers les hanches »**.',
+          ],
+          interet:'Ajoute un tirage vertical au rowing du Jour A. La prise large vise **la largeur du dos**. En volume modéré (10-12) pour accumuler du travail **sans fatiguer le bas du dos**, déjà sollicité par le rowing barre.'
+        }},
+      {id:'b2',restTime:120,name:'Tirage vertical neutre',format:'3×8-12 · RIR 1-2',sets:3,
+        info:{
+          gif:'gifs/tirage-vertical-neutre.webp',
+          muscles:{ main:['Grand dorsal'], secondary:['Biceps', 'Grand rond', 'Milieu du dos'] },
+          execution:[
+            '**Poignée triangle** (prises parallèles), cuisses bien bloquées, buste légèrement penché en arrière.',
+            'Tire la poignée **vers le haut de la poitrine**, **coudes serrés vers les hanches**.',
+            'En bas : poitrine sortie, omoplates serrées, **pause de 1-2 s**.',
+            '**Remonte lentement**, bras presque tendus, sans laisser les épaules monter aux oreilles.',
+          ],
+          erreurs:[
+            'Charger trop et **raccourcir l\'amplitude**.',
+            '**Relâcher les épaules** d\'un coup au retour.',
+            'Aller vite : sur un exercice lourd, **le contrôle compte double**.',
+          ],
+          interet:'Travaillé lourd (6-8), c\'est **ton chemin vers les tractions**. La prise neutre **ménage les épaules** et laisse charger plus. Le jour où tu tireras l\'équivalent de ton poids de corps 6 fois ici, la traction stricte ne sera plus loin.'
+        }},
+      {id:'c2',restTime:120,name:'Rowing poulie basse',format:'3×8-12 · RIR 1-2',sets:3,
+        info:{
+          gif:'gifs/tirage-horizontal-serre.webp',
+          muscles:{ main:['Milieu du dos (rhomboïdes, trapèzes)', 'Grand dorsal'], secondary:['Deltoïdes postérieurs', 'Biceps'] },
+          execution:[
+            'Pieds sur les cale-pieds, genoux légèrement fléchis, **poignée serrée**. **Buste droit, abdos gainés**.',
+            'Tire la poignée **vers le nombril** en **rapprochant les omoplates**, coudes qui frôlent le corps.',
+            'Marque **1 seconde de contraction** en fin de tirage, poitrine sortie.',
+            '**Reviens lentement** jusqu\'aux bras tendus en laissant les omoplates s\'écarter, sans que la charge se repose.',
+          ],
+          erreurs:[
+            '**Balancer le buste** d\'avant en arrière pour tirer plus lourd.',
+            'Tirer **avec les bras** au lieu des coudes.',
+            '**Arrondir le dos** en fin de retour.',
+          ],
+          interet:'Complète les tirages verticaux des Jours A et B par un tirage horizontal. La prise serrée vise **le milieu du dos**, ce qui donne **l\'épaisseur et une meilleure posture**. En 10-12 pour accumuler du volume sans grosse fatigue.'
+        }},
     {id:'x-oiseau-machine',restTime:60,name:'Oiseau machine',reps:'12-15',format:'3×12-15 · RIR 0-1',sets:3,
       info:{
         gif:'gifs/oiseau-machine.webp',
@@ -250,26 +252,25 @@ const PROGRAM = [
     ]
   },
   {
-    id:'C', name:'Push B', subtitle:'Militaire · développé assis · hack', accent:'#D9702E', when:'Push',
+    id:'C', name:'Push B', subtitle:'Militaire machine · couché · incliné barre · presse', accent:'#D9702E', when:'Push',
     exercises: [
-      {id:'b1',topSet:true,restTime:180,name:'Développé militaire',format:'Top set 4-6 + 3×6-8 · RIR 1-2',sets:4,rankKey:'ohp',
-        info:{
-          gif:'gifs/developpe-militaire-halteres.webp',
-          muscles:{ main:['Deltoïdes antérieurs et latéraux'], secondary:['Triceps', 'Haut des pectoraux', 'Abdos (gainage)'] },
-          execution:[
-            '**Debout, pieds largeur d\'épaules**, barre posée sur le haut de la poitrine, au creux des paumes, **coudes sous la barre**.',
-            '**Gaine abdos, fessiers et cuisses**. Inspire avant de pousser.',
-            '**Pousse à la verticale** en **reculant légèrement la tête** pour laisser passer la barre, puis ramène la tête sous la barre une fois passée.',
-            'En haut, bras tendus, barre **au-dessus du milieu du pied**, coudes très légèrement fléchis. Souffle.',
-            'Redescends lentement **jusqu\'aux clavicules**.',
-          ],
-          erreurs:[
-            '**Cambrer le bas du dos** pour finir la répétition : c\'est trop lourd pour ton gainage.',
-            '**Balancer le buste** ou pousser avec les jambes.',
-            'Barre qui part vers l\'avant au lieu de monter droit. En cas de gêne à l\'épaule, **élargis un peu la prise**.',
-          ],
-          interet:'Le mouvement de force principal des épaules, et ton **troisième marqueur de rang**. Debout, il demande beaucoup de gainage. Top set puis back-off, comme au développé couché.'
-        }},
+    {id:'x-epaules-machine',topSet:true,restTime:180,name:'Développé militaire machine',reps:'6-8',format:'Top set 4-6 + 3×6-8 · RIR 1-2',sets:4,
+      info:{
+        gif:'gifs/developpe-epaules-machine.webp',
+        muscles:{ main:['Deltoïdes antérieurs et latéraux'], secondary:['Triceps', 'Haut des pectoraux'] },
+        execution:[
+          'Règle le siège : **poignées à hauteur d\'épaules**. Trop bas, tu perds de l\'amplitude.',
+          'Dos contre le dossier, **abdos gainés**, prise pronation (ou neutre si l\'épaule est sensible).',
+          'Pousse au-dessus de la tête **jusqu\'aux bras presque tendus**.',
+          '**Redescends lentement** jusqu\'au niveau des épaules, sans reposer la charge en bas.',
+        ],
+        erreurs:[
+          '**Cambrer le dos** pour finir la répétition.',
+          '**Reposer la pile** entre les répétitions.',
+          '**Siège mal réglé**. Si l\'épaule fait mal : plus léger, prise neutre, ou un autre exercice.',
+        ],
+        interet:'Remplaçant du développé militaire : **plus stable, moins de gainage**, et **sans danger si tu échoues** sur une répétition. Idéal quand le dos est fatigué.'
+      }},
       {id:'a1v',restTime:150,name:'Développé couché barre · volume',format:'3×8-10 · RIR 2 · ~80 % du top set',sets:3,rankKey:'bench',
         info:{
           gif:'gifs/developpe-couche-barre.webp',
@@ -290,22 +291,22 @@ const PROGRAM = [
           ],
           interet:'L\'exercice de base des pectoraux, et **ton marqueur de force principal** (c\'est lui qui donne ton rang). Un top set lourd puis deux séries de back-off : assez de travail pour progresser, en tenant dans l\'heure avec l\'échauffement.'
         }},
-    {id:'x-pecfly',restTime:75,name:'Pec deck',reps:'12-15',format:'3×12-15 · RIR 0-1',sets:3,
+    {id:'x-incline-barre',restTime:150,name:'Développé incliné barre',reps:'8-10',format:'3×8-10 · RIR 1-2',sets:3,
       info:{
-        gif:'gifs/pec-fly-machine.webp',
-        muscles:{ main:['Pectoraux'], secondary:['Deltoïdes antérieurs'] },
+        gif:'gifs/incline-barre.webp',
+        muscles:{ main:['Haut des pectoraux'], secondary:['Deltoïdes antérieurs', 'Triceps'] },
         execution:[
-          'Règle le siège : **poignées à hauteur de poitrine**. Dos plaqué au dossier, tête dans l\'axe.',
-          '**Coudes légèrement fléchis et fixes** pendant tout le mouvement.',
-          'Rapproche les poignées devant toi **en arc de cercle** en soufflant, sans qu\'elles se touchent. **Serre les pecs 1 à 2 s**.',
-          '**Reviens lentement** jusqu\'à sentir l\'étirement, sans reposer la charge entre les répétitions.',
+          'Banc **incliné à 30-45°**, pieds ancrés, **omoplates serrées et basses**, fesses collées au banc.',
+          'Prise **un peu plus large que les épaules**, poignets droits.',
+          'Descends la barre **en 2 secondes jusqu\'au haut de la poitrine**, sous les clavicules.',
+          'Pousse **vers le haut et légèrement vers l\'arrière**, sans verrouiller brutalement les coudes.',
         ],
         erreurs:[
-          '**Avancer le buste** ou pousser avec les pieds.',
-          '**Prendre de l\'élan**.',
-          '**Ouvrir trop loin** en arrière : arrête-toi quand tu sens l\'étirement.',
+          '**Banc trop incliné** (au-delà de 45°) : ce sont les épaules qui travaillent.',
+          '**Décoller les fesses** pour pousser plus lourd.',
+          '**Rebondir sur la poitrine**.',
         ],
-        interet:'Isole les pectoraux sans gérer l\'équilibre, avec une **tension constante**. Bon en finition ou quand les bancs sont pris. **Ne remplace pas un développé** pour la force, mais complète bien.'
+        interet:'Le meilleur exo pour **le haut des pecs**, la partie qui remplit le haut du torse et donne une carrure plus large. Même plaisir que le couché, angle différent.'
       }},
       {id:'a5',restTime:60,name:'Élévations latérales',format:'5×12-15 · dernière à fond',sets:5,
         info:{
@@ -340,22 +341,23 @@ const PROGRAM = [
         ],
         interet:'Le grand classique du triceps : simple, efficace, **facile à doser**.'
       }},
-    {id:'x-hack',restTime:150,name:'Hack squat',reps:'8-10',format:'3×8-10 · RIR 2',sets:3,
-      info:{
-        gif:'gifs/hack-squat.webp',
-        muscles:{ main:['Quadriceps'], secondary:['Fessiers', 'Adducteurs'] },
-        execution:[
-          'Dos et épaules **bien calés** contre les coussins, pieds au milieu de la plateforme, largeur d\'épaules.',
-          'Débloque les sécurités.',
-          'Descends **lentement jusqu\'à 90°** ou un peu plus bas si c\'est confortable.',
-          'Remonte en poussant dans toute la plante du pied, **sans verrouiller les genoux**, puis remets les sécurités.',
-        ],
-        erreurs:[
-          '**Talons qui décollent** : avance un peu les pieds.',
-          '**Verrouiller les genoux** en haut.',
-        ],
-        interet:'Le meilleur ami des quadriceps : **dos protégé**, charge lourde possible.'
-      }},
+      {id:'x-presse',restTime:120,name:'Presse à cuisses',format:'3×10-12 · RIR 2',sets:3,
+        info:{
+          gif:'gifs/presse-cuisses.webp',
+          muscles:{ main:['Quadriceps', 'Fessiers'], secondary:['Ischio-jambiers', 'Adducteurs'] },
+          execution:[
+            '**Dos et fessiers plaqués au dossier**. Pieds à plat, **largeur de hanches**, au milieu ou un peu haut sur la plateforme, pointes légèrement ouvertes.',
+            '**Déverrouille les sécurités**. Inspire et descends lentement jusqu\'à **environ 90° aux genoux**, ou **plus bas** si le bas du dos reste collé.',
+            'Pousse en soufflant, **par les talons et le milieu du pied**, **genoux dans l\'axe des orteils**.',
+            'Arrête **juste avant de verrouiller** les genoux en haut. **Remets les sécurités** à la fin.',
+          ],
+          erreurs:[
+            '**Décoller le bas du dos** ou les fessiers en bas : c\'est que tu descends trop bas pour ta mobilité.',
+            'Laisser les genoux **rentrer vers l\'intérieur**.',
+            '**Verrouiller les genoux** en haut ou faire des demi-répétitions pour charger plus.',
+          ],
+          interet:'Le plus simple pour travailler les jambes **sans charger le dos** ni apprendre de technique. **Pieds plus hauts**, tu travailles plus les fessiers ; plus bas, plus les quadriceps. Les jambes sont les plus gros muscles du corps : plus de muscle, **plus de calories brûlées au repos**.'
+        }},
     {id:'x-legext',restTime:75,name:'Leg extension',reps:'12-15',format:'2×12-15 · RIR 1',sets:2,
       info:{
         gif:'gifs/leg-extension.webp',
@@ -375,7 +377,7 @@ const PROGRAM = [
     ]
   },
   {
-    id:'D', name:'Pull B', subtitle:'Tirages · T-bar · curl incliné', accent:'#1A9E8F', when:'Pull',
+    id:'D', name:'Pull B', subtitle:'Tirage neutre · large · rowing poulie · curl poulie', accent:'#1A9E8F', when:'Pull',
     exercises: [
       {id:'b2',topSet:true,restTime:150,name:'Tirage vertical neutre',format:'Top set 6-8 + 3×8-10 · RIR 1-2',sets:4,
         info:{
@@ -412,22 +414,23 @@ const PROGRAM = [
           ],
           interet:'Ajoute un tirage vertical au rowing du Jour A. La prise large vise **la largeur du dos**. En volume modéré (10-12) pour accumuler du travail **sans fatiguer le bas du dos**, déjà sollicité par le rowing barre.'
         }},
-    {id:'x-tbar',restTime:120,name:'Rowing T-bar machine',reps:'8-10',format:'3×8-10 · RIR 1-2',sets:3,
-      info:{
-        gif:'gifs/rowing-t-bar-machine.webp',
-        muscles:{ main:['Milieu du dos', 'Grand dorsal'], secondary:['Biceps', 'Lombaires (gainage)', 'Deltoïdes postérieurs'] },
-        execution:[
-          'Pieds sur la plateforme, **poitrine contre le coussin** (ou buste penché à 45° dos plat si pas de coussin).',
-          'Attrape les poignées, **dos plat, abdos serrés**.',
-          'Tire la barre **vers le bas de la poitrine** en serrant les omoplates.',
-          '**Redescends sous contrôle** jusqu\'aux bras tendus.',
-        ],
-        erreurs:[
-          '**Arrondir le dos** : c\'est le piège numéro un.',
-          '**Donner des coups de reins** pour monter la charge.',
-        ],
-        interet:'Un rowing **lourd et stable** : tu peux charger plus qu\'aux haltères, avec un dos bien protégé.'
-      }},
+      {id:'c2',restTime:120,name:'Rowing poulie basse',format:'3×10-12 · RIR 1-2',sets:3,
+        info:{
+          gif:'gifs/tirage-horizontal-serre.webp',
+          muscles:{ main:['Milieu du dos (rhomboïdes, trapèzes)', 'Grand dorsal'], secondary:['Deltoïdes postérieurs', 'Biceps'] },
+          execution:[
+            'Pieds sur les cale-pieds, genoux légèrement fléchis, **poignée serrée**. **Buste droit, abdos gainés**.',
+            'Tire la poignée **vers le nombril** en **rapprochant les omoplates**, coudes qui frôlent le corps.',
+            'Marque **1 seconde de contraction** en fin de tirage, poitrine sortie.',
+            '**Reviens lentement** jusqu\'aux bras tendus en laissant les omoplates s\'écarter, sans que la charge se repose.',
+          ],
+          erreurs:[
+            '**Balancer le buste** d\'avant en arrière pour tirer plus lourd.',
+            'Tirer **avec les bras** au lieu des coudes.',
+            '**Arrondir le dos** en fin de retour.',
+          ],
+          interet:'Complète les tirages verticaux des Jours A et B par un tirage horizontal. La prise serrée vise **le milieu du dos**, ce qui donne **l\'épaisseur et une meilleure posture**. En 10-12 pour accumuler du volume sans grosse fatigue.'
+        }},
     {id:'x-oiseau-machine',restTime:60,name:'Oiseau machine',reps:'12-15',format:'3×12-15 · RIR 0-1',sets:3,
       info:{
         gif:'gifs/oiseau-machine.webp',
@@ -462,37 +465,39 @@ const PROGRAM = [
           ],
           interet:'Isolation du deltoïde latéral, celui qui donne **la largeur d\'épaules** et que les développés travaillent peu. En 12-15 répétitions, lent et propre : ce muscle répond **au volume et à la technique**, pas à la charge.'
         }},
-    {id:'x-curl-incline',restTime:60,name:'Curl incliné',reps:'10-12',format:'3×10-12 · RIR 0-1',sets:3,
+    {id:'x-curl-poulie',restTime:60,name:'Curl poulie',reps:'10-12',format:'3×10-12 · RIR 0-1',sets:3,
       info:{
-        gif:'gifs/curl-incline-halteres.webp',
-        muscles:{ main:['Biceps (longue portion)'], secondary:['Avant-bras'] },
+        gif:'gifs/curl-poulie-basse.webp',
+        muscles:{ main:['Biceps'], secondary:['Brachial', 'Avant-bras'] },
         execution:[
-          'Banc incliné à **45-60°**, dos collé, **bras pendants à la verticale**.',
-          'Paumes vers l\'avant.',
-          'Monte les haltères **sans avancer les coudes**.',
-          '**Redescends complètement**, bras tendus : c\'est l\'étirement qui fait tout.',
+          'Debout **face à la poulie basse**, pieds largeur d\'épaules, barre droite ou EZ en supination, à largeur d\'épaules.',
+          '**Coudes collés au corps** : seul l\'avant-bras bouge.',
+          'Monte la barre près des épaules, **pause en contraction**.',
+          '**Redescends lentement** jusqu\'aux bras tendus, **sans te reposer en bas** : la poulie garde la tension.',
         ],
         erreurs:[
-          '**Avancer les coudes** pendant la montée.',
-          '**Charger trop lourd** et perdre l\'amplitude.',
+          '**Coudes qui avancent** ou s\'écartent.',
+          '**Élan du buste**.',
+          'Amplitude partielle. Dans les trois cas : **baisse la charge**.',
         ],
-        interet:'Bras derrière le corps, le biceps est **étiré au maximum** : un des curls les plus efficaces pour le développer.'
+        interet:'La poulie garde une **tension sur tout le mouvement**, même en bas, là où la barre libre n\'en donne presque pas. Isolation stricte qui permet de progresser en charge **sans tricher**. Bon remplaçant du curl EZ.'
       }},
-    {id:'x-legcurl-allonge',restTime:90,name:'Leg curl allongé',reps:'10-12',format:'3×10-12 · RIR 1-2',sets:3,
+    {id:'x-legcurl',restTime:90,name:'Leg curl',reps:'10-12',format:'3×10-12 · RIR 1-2',sets:3,
       info:{
-        gif:'gifs/leg-curl-allonge.webp',
+        gif:'gifs/leg-curl-assis.webp',
         muscles:{ main:['Ischio-jambiers'], secondary:['Mollets'] },
         execution:[
-          'Allongé sur le ventre, **genoux juste au bord du coussin**, boudin au-dessus des talons.',
-          'Hanches **plaquées** sur le banc.',
-          'Ramène les talons **vers les fesses**, serre 1 seconde.',
-          '**Redescends lentement** sans reposer la charge.',
+          'Règle la machine : **genoux alignés avec l\'axe de rotation**, dos calé, boudin du bas juste au-dessus des chevilles, boudin du haut sur les cuisses.',
+          '**Tiens les poignées** pour rester collé au siège.',
+          'Ramène les talons sous le siège en soufflant, **le plus loin possible, tiens 1 seconde**.',
+          '**Remonte lentement (2 secondes)**, sans laisser la charge retomber.',
         ],
         erreurs:[
-          '**Décoller les hanches** du banc.',
-          '**Lâcher la descente**.',
+          '**Charger trop** : si les mollets font le travail ou si le buste bouge, baisse la charge.',
+          '**Amplitude incomplète**.',
+          '**Mouvement saccadé**.',
         ],
-        interet:'L\'autre version du leg curl, **si la machine assise est prise**. Même muscles, même efficacité.'
+        interet:'Isole **l\'arrière des cuisses**, souvent faible chez les cyclistes. Il équilibre le travail des quadriceps à la presse et **protège les genoux**.'
       }},
     ]
   }

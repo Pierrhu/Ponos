@@ -1,5 +1,5 @@
 // Changer ce numéro force le nettoyage des anciens caches.
-const CACHE = 'ponos-v41';
+const CACHE = 'ponos-v42';
 
 const PRECACHE = [
   './',

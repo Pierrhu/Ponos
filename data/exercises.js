@@ -799,23 +799,6 @@ const EXTRA_EXERCISES = [
         interet:'**Non négociable** pour un cycliste qui passe des heures penché vers l\'avant : il renforce **l\'arrière des épaules et la coiffe des rotateurs**, qui équilibrent tout le travail de développé. Moins de douleurs d\'épaule, meilleure posture, et l\'arrière de l\'épaule, souvent oublié, prend du volume.'
       }},
   // ── Retirés du Jour C le 6/11 (rowing et face pull pas aimés), gardés pour l'historique ──
-    {id:'c2',muscle:'Dos',restTime:90,name:'Tirage horizontal serré',format:'3×10-12',sets:3,
-      info:{
-        gif:'gifs/tirage-horizontal-serre.webp',
-        muscles:{ main:['Milieu du dos (rhomboïdes, trapèzes)', 'Grand dorsal'], secondary:['Deltoïdes postérieurs', 'Biceps'] },
-        execution:[
-          'Pieds sur les cale-pieds, genoux légèrement fléchis, **poignée serrée**. **Buste droit, abdos gainés**.',
-          'Tire la poignée **vers le nombril** en **rapprochant les omoplates**, coudes qui frôlent le corps.',
-          'Marque **1 seconde de contraction** en fin de tirage, poitrine sortie.',
-          '**Reviens lentement** jusqu\'aux bras tendus en laissant les omoplates s\'écarter, sans que la charge se repose.',
-        ],
-        erreurs:[
-          '**Balancer le buste** d\'avant en arrière pour tirer plus lourd.',
-          'Tirer **avec les bras** au lieu des coudes.',
-          '**Arrondir le dos** en fin de retour.',
-        ],
-        interet:'Complète les tirages verticaux des Jours A et B par un tirage horizontal. La prise serrée vise **le milieu du dos**, ce qui donne **l\'épaisseur et une meilleure posture**. En 10-12 pour accumuler du volume sans grosse fatigue.'
-      }},
     {id:'c5',muscle:'Épaules',restTime:45,name:'Face pull corde',format:'2×15-20',sets:2,
       info:{
         gif:'gifs/face-pull.webp',
@@ -1076,6 +1059,42 @@ const EXTRA_EXERCISES = [
         ],
         interet:'Vise **le haut des pectoraux**, souvent en retard. Placé après le couché, il n\'a **pas besoin d\'être lourd** pour être efficace. Les haltères donnent une plus grande amplitude et font travailler chaque bras seul.'
       }},
+  {id:'x-incline-barre',muscle:'Pectoraux',restTime:150,name:'Développé incliné barre',reps:'8-10',format:'3×8-10',sets:3,
+    info:{
+      gif:'gifs/incline-barre.webp',
+      muscles:{ main:['Haut des pectoraux'], secondary:['Deltoïdes antérieurs', 'Triceps'] },
+      execution:[
+        'Banc **incliné à 30-45°**, pieds ancrés, **omoplates serrées et basses**, fesses collées au banc.',
+        'Prise **un peu plus large que les épaules**, poignets droits.',
+        'Descends la barre **en 2 secondes jusqu\'au haut de la poitrine**, sous les clavicules.',
+        'Pousse **vers le haut et légèrement vers l\'arrière**, sans verrouiller brutalement les coudes.',
+      ],
+      erreurs:[
+        '**Banc trop incliné** (au-delà de 45°) : ce sont les épaules qui travaillent.',
+        '**Décoller les fesses** pour pousser plus lourd.',
+        '**Rebondir sur la poitrine**.',
+      ],
+      interet:'Le meilleur exo pour **le haut des pecs**, la partie qui remplit le haut du torse et donne une carrure plus large. Même plaisir que le couché, angle différent.'
+    }},
+  // ── Sortis le 4/12 (passage à L'Orange Bleue de Vinon) ──
+    {id:'b1',muscle:'Épaules',topSet:true,restTime:180,name:'Développé militaire',format:'Top set 4-6 + 3×6-8 · RIR 1-2',sets:4,rankKey:'ohp',
+      info:{
+        gif:'gifs/developpe-militaire-halteres.webp',
+        muscles:{ main:['Deltoïdes antérieurs et latéraux'], secondary:['Triceps', 'Haut des pectoraux', 'Abdos (gainage)'] },
+        execution:[
+          '**Debout, pieds largeur d\'épaules**, barre posée sur le haut de la poitrine, au creux des paumes, **coudes sous la barre**.',
+          '**Gaine abdos, fessiers et cuisses**. Inspire avant de pousser.',
+          '**Pousse à la verticale** en **reculant légèrement la tête** pour laisser passer la barre, puis ramène la tête sous la barre une fois passée.',
+          'En haut, bras tendus, barre **au-dessus du milieu du pied**, coudes très légèrement fléchis. Souffle.',
+          'Redescends lentement **jusqu\'aux clavicules**.',
+        ],
+        erreurs:[
+          '**Cambrer le bas du dos** pour finir la répétition : c\'est trop lourd pour ton gainage.',
+          '**Balancer le buste** ou pousser avec les jambes.',
+          'Barre qui part vers l\'avant au lieu de monter droit. En cas de gêne à l\'épaule, **élargis un peu la prise**.',
+        ],
+        interet:'Le mouvement de force principal des épaules, et ton **troisième marqueur de rang**. Debout, il demande beaucoup de gainage. Top set puis back-off, comme au développé couché.'
+      }},
 ];
 
 // Remplaçants proposés en premier pour chaque exercice (les autres restent
@@ -1142,6 +1161,7 @@ const ALTERNATIVES = {
   'x-farmer':       ['x-planche', 'x-releve-jambes'],
   'x-curl-marteau': ['x-curl-poulie', 'x-curl-machine', 'x-curl-incline'],
   'a1v':            ['x-dc-machine', 'x-chest-press', 'a3'],
+  'x-incline-barre': ['x-incline-machine', 'a3', 'x-dc-machine'],
 };
 
 // ── Couleurs des groupes musculaires ─────────────────────────────────────────
